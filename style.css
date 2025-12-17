@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  font-family: 'Inter', Arial, sans-serif;
+}
+
+.author-info {
+  font-size: 14px;
+  text-align: center;
+  margin-top: 16px;
+  color: rgb(55, 65, 81);
+}
+
+.author-info a {
+  text-decoration: none;
+}
+
+.header{
+  margin-top: 47px;
+  text-align: center;
+}
+
+.header h1{
+  margin-bottom: 15px;
+}
+
+.main{
+  max-width: 700px;
+  /* background-color: aqua; */
+  margin: 6rem auto;
+  /* padding: 0 0 0 6rem; */
+}
+
+.main h2{
+  margin-top: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.main a{
+  text-decoration: none;
+  color: #2563eb;
+}
+
+.main a:hover{
+  text-decoration: underline;
+}
+
+.main p{
+  padding: 20px 0;
+  line-height: 1.6;
+}
+
+.main ol{
+  padding: 0 25px;
+}
+
+.main ol li{
+  line-height: 2;
+}
+
+.divider{
+  margin: 25px 0;
+  border: none;
+  border-top: 1px solid #e5e7eb;
+}
+
+.main ul{
+padding: 0 25px;
+}
+.main ul li {
+  line-height: 2;
+}
+
+/* @media (min-width: 576px) {
+
+  .header {
+    max-width: 70%;
+    margin: 2rem auto;
+    padding: 2rem 0;
+  }
+
+  .header h1 {
+    font-size: 2.6rem;
+  }
+
+  .header p {
+    padding-top: 10px;
+    font-size: 1rem;
+  }
+
+  .main {
+    margin: 3rem auto;
+  }
+
+  .main h2 {
+    font-size: 1.5rem;
+  }
+
+  .main p {
+    font-size: 1.3rem;
+  }
+
+  .main li {
+    font-size: 1.3rem;
+  }
+}
+
+ */
+@media (max-width: 768px) {
+
+  .header {
+    max-width: 70%;
+    margin: 2rem auto;
+    padding: 2rem 0;
+  }
+
+  .main {
+    margin: 3rem 50px;
+  }
+
+}
+
+
